@@ -1,0 +1,196 @@
+* {
+  box-sizing: border-box;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: linear-gradient(180deg, #c87c52 0%, #b35c7a 40%, #5c3f76 100%);
+  color: #fff;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+main {
+  min-height: 100vh;
+}
+
+/* Navigation */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 2rem;
+  background: rgba(30, 15, 15, 0.95);
+  color: #fff;
+}
+
+.navbar-left,
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.navbar-links a {
+  margin: 0 0.75rem;
+  font-size: 0.95rem;
+}
+
+.navbar-links a.active {
+  border-bottom: 2px solid #ff4b9a;
+  padding-bottom: 0.15rem;
+}
+
+.navbar-search {
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 30% 30%, #ffdd55, #ff4b9a);
+  font-size: 0.9rem;
+}
+
+.navbar-login-btn {
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.85rem;
+  background: #f44336;
+  color: white;
+}
+
+/* Layout wrapper */
+.page-container {
+  padding: 1.25rem 2rem 3rem;
+}
+
+/* Sections */
+.section {
+  margin-bottom: 2rem;
+}
+
+.section-header {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  background: #111;
+  font-size: 0.9rem;
+}
+
+.section-grid {
+  margin-top: 1rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1rem;
+}
+
+/* Cards */
+.story-card {
+  background: #111;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.story-thumb {
+  background: #333;
+  height: 210px;
+}
+
+.story-body {
+  padding: 0.6rem 0.75rem 0.8rem;
+  font-size: 0.8rem;
+}
+
+.story-title {
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.story-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.25rem;
+}
+
+.badge-new {
+  background: #e53935;
+  color: #fff;
+  border-radius: 0.25rem;
+  padding: 0.15rem 0.35rem;
+  font-size: 0.65rem;
+}
+
+.episode-pill {
+  background: #222;
+  border-radius: 999px;
+  padding: 0.15rem 0.5rem;
+  font-size: 0.65rem;
+  display: inline-block;
+  margin-right: 0.25rem;
+  margin-top: 0.25rem;
+}
+
+/* Featured banner mock */
+.featured-banner {
+  margin-top: 1rem;
+  border-radius: 0.75rem;
+  background: radial-gradient(circle at 10% 0%, #4dd0e1, #283593);
+  padding: 2rem;
+  min-height: 200px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.featured-title {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.featured-subtitle {
+  font-size: 0.95rem;
+  max-width: 480px;
+}
+
+/* Simple responsive tweaks */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0.75rem 1rem;
+  }
+
+  .page-container {
+    padding: 1rem;
+  }
+
+  .featured-banner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
